@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Fantastic Four</title>
+</head>
+<body>
+    <header>
+        <img src="img/OIP.webp" width="125" alt="Fantastic Four Logo">  
+        <h1>Fantastic Four</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#multimedia">Trailer</a></li>
+            <li><a href="#cast">Actoreds</a></li>
+            <li><a href="#newsletter">Formulario</a></li>
+        </ul>
+    </nav>
+    <section id="multimedia">
+        <h2>Tràiler</h2>
+        <iframe src="https://www.youtube.com/embed/6NNwtpzrFTs" allowfullscreen></iframe>
+        <p>Cuenta como cuatro astronautas obtienen poderes tras un accidente csmico y deben unirse como equipo para salvar la Tierra de una amenaza galática</p>
+    </section>
+    <section id="cast">
+        <h2>Repartiment</h2>
+        <table border="1">
+            <tr><td colspan="3">Els Quatre Fantàstics</td></tr>
+            <tr><td>Reed Richards</td><td>Pedro Pascal</td><td><img src="img/Reed_Richards_29_from_Doctor_Strange_in_the_Multiverse_of_Madness_001.webp" alt="Reed Richards" width="100"></td></tr>
+            <tr><td>Sue Storm</td><td>Vanessa Kirby</td><td><img src="img/meet-sue-storm-of-the-fantastic-four-pl-1242x2668.jpg" alt="Sue Storm" width="70"></td></tr>
+            <tr><td>Johnny Storm</td><td>Joseph Quinn</td><td><img src="img/joseph-quinn-arrives-at-the-premiere-of-warfare-on-thursday-march-27-2025-at-the-dga-theater-in-los-angeles-ap-photochris-pizzello-3A80GYG.jpg" alt="Johnny Storm" width="100"></td></tr>
+            <tr><td>Ben Grimm</td><td>Ebon Moss-Bachrach</td><td><img src="img/ben-grimm-in-the-fantastic-four-first-steps-2025-41-2048x2048.jpg" alt="Ben Grimm" width="100"></td></tr>
+        </table>
+    </section>
+    <section id="newsletter">
+        <h2>Newsletter</h2>
+        <form onsubmit="alert('Gracias por suscribirte al newsletter!'); return false;">
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</body>
+</html>
